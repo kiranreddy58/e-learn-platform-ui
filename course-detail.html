@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Detail - EduLearn</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>EduLearn</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="courses.html" class="nav-link">Courses</a>
+                </li>
+                <li class="nav-item">
+                    <a href="profile.html" class="nav-link">My Learning</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">About</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Course Hero -->
+    <section class="course-hero">
+        <div class="container">
+            <div class="course-hero-content">
+                <div class="course-info">
+                    <div class="breadcrumb">
+                        <a href="courses.html">Courses</a> > <span id="course-category">Web Development</span>
+                    </div>
+                    <h1 id="course-title">Complete Web Development Bootcamp</h1>
+                    <p id="course-description">Master modern web development with HTML, CSS, JavaScript, React, Node.js, and more. Build real-world projects and launch your career as a full-stack developer.</p>
+                    
+                    <div class="course-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-star"></i>
+                            <span id="course-rating">4.8</span>
+                            <span class="rating-count">(2,847 reviews)</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span id="course-students">15,234 students</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            <span id="course-duration">52 hours</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-signal"></i>
+                            <span id="course-level">All Levels</span>
+                        </div>
+                    </div>
+
+                    <div class="instructor-info">
+                        <img src="https://via.placeholder.com/50" alt="Instructor" class="instructor-avatar">
+                        <div>
+                            <div class="instructor-name" id="instructor-name">John Smith</div>
+                            <div class="instructor-title">Senior Full Stack Developer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-preview">
+                    <div class="video-container">
+                        <div class="video-placeholder" id="course-preview-video">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Preview Course</span>
+                        </div>
+                    </div>
+                    <div class="course-price">
+                        <div class="price-info">
+                            <span class="current-price" id="course-price">$89.99</span>
+                            <span class="original-price">$199.99</span>
+                            <span class="discount">55% off</span>
+                        </div>
+                        <button class="btn btn-primary btn-large" id="enroll-btn">Enroll Now</button>
+                        <div class="guarantee">
+                            <i class="fas fa-shield-alt"></i>
+                            30-day money-back guarantee
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Content -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-layout">
+                <div class="main-content">
+                    <!-- What You'll Learn -->
+                    <div class="content-section">
+                        <h2>What You'll Learn</h2>
+                        <div class="learning-objectives">
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Build responsive websites using HTML5, CSS3, and JavaScript</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Master React.js and build modern single-page applications</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Learn Node.js and Express.js for backend development</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Work with databases using MongoDB and SQL</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Deploy applications to cloud platforms</span>
+                            </div>
+                            <div class="objective-item">
+                                <i class="fas fa-check"></i>
+                                <span>Build a complete portfolio of projects</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course Curriculum -->
+                    <div class="content-section">
+                        <h2>Course Curriculum</h2>
+                        <div class="curriculum-info">
+                            <span>8 sections • 95 lectures • 52h 30m total length</span>
+                        </div>
+                        <div class="curriculum-list" id="curriculum-list">
+                            <!-- Curriculum will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Requirements -->
+                    <div class="content-section">
+                        <h2>Requirements</h2>
+                        <ul class="requirements-list">
+                            <li>Basic computer skills and internet access</li>
+                            <li>No prior programming experience required</li>
+                            <li>A computer with Windows, Mac, or Linux</li>
+                            <li>Willingness to learn and practice coding</li>
+                        </ul>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="content-section">
+                        <h2>Description</h2>
+                        <div class="course-description-full">
+                            <p>Welcome to the Complete Web Development Bootcamp! This comprehensive course is designed to take you from a complete beginner to a job-ready full-stack web developer.</p>
+                            <p>You'll learn by building real-world projects and gain hands-on experience with the most in-demand technologies in the industry. Our curriculum is constantly updated to reflect the latest trends and best practices in web development.</p>
+                            <p>By the end of this course, you'll have built multiple projects including a personal portfolio website, an e-commerce application, and a social media platform. You'll also have the confidence and skills to start your career as a web developer or freelancer.</p>
+                        </div>
+                    </div>
+
+                    <!-- Reviews -->
+                    <div class="content-section">
+                        <h2>Student Reviews</h2>
+                        <div class="reviews-summary">
+                            <div class="rating-breakdown">
+                                <div class="overall-rating">
+                                    <span class="rating-number">4.8</span>
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-text">Course Rating</span>
+                                </div>
+                                <div class="rating-bars">
+                                    <div class="rating-bar">
+                                        <span>5 stars</span>
+                                        <div class="bar"><div class="fill" style="width: 75%"></div></div>
+                                        <span>75%</span>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>4 stars</span>
+                                        <div class="bar"><div class="fill" style="width: 20%"></div></div>
+                                        <span>20%</span>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>3 stars</span>
+                                        <div class="bar"><div class="fill" style="width: 3%"></div></div>
+                                        <span>3%</span>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>2 stars</span>
+                                        <div class="bar"><div class="fill" style="width: 1%"></div></div>
+                                        <span>1%</span>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>1 star</span>
+                                        <div class="bar"><div class="fill" style="width: 1%"></div></div>
+                                        <span>1%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reviews-list" id="reviews-list">
+                            <!-- Reviews will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar">
+                    <div class="sidebar-card">
+                        <h3>Course Features</h3>
+                        <div class="feature-list">
+                            <div class="feature-item">
+                                <i class="fas fa-video"></i>
+                                <span>52 hours on-demand video</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-file-alt"></i>
+                                <span>15 articles</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-download"></i>
+                                <span>25 downloadable resources</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Access on mobile and TV</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-infinity"></i>
+                                <span>Full lifetime access</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificate of completion</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-card">
+                        <h3>Related Courses</h3>
+                        <div class="related-courses" id="related-courses">
+                            <!-- Related courses will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="video-wrapper">
+                <video id="course-video" controls>
+                    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>EduLearn</span>
+                    </div>
+                    <p>Empowering learners worldwide with quality education and innovative learning experiences.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="profile.html">My Learning</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Data Science</a></li>
+                        <li><a href="#">Design</a></li>
+                        <li><a href="#">Business</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EduLearn. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/course-detail.js"></script>
+</body>
+</html>

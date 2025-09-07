@@ -1,0 +1,501 @@
+/* ===== COURSE-SPECIFIC COMPONENTS ===== */
+
+/* Course Hero Section */
+.course-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 120px 0 60px;
+    margin-top: 70px;
+}
+
+.course-hero-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.course-info {
+    padding-right: 2rem;
+}
+
+.breadcrumb {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.breadcrumb a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: white;
+}
+
+.course-preview {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.video-container {
+    margin-bottom: 2rem;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 200px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.video-placeholder:hover {
+    background: rgba(0, 0, 0, 0.4);
+    transform: scale(1.02);
+}
+
+.video-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+}
+
+.course-price {
+    text-align: center;
+}
+
+.price-info {
+    margin-bottom: 1.5rem;
+}
+
+.current-price {
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.original-price {
+    font-size: 1.2rem;
+    opacity: 0.7;
+    text-decoration: line-through;
+    margin-right: 0.5rem;
+}
+
+.discount {
+    background: #e74c3c;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.guarantee {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    opacity: 0.9;
+}
+
+/* Course Content Layout */
+.course-content {
+    padding: 4rem 0;
+}
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 3rem;
+}
+
+.main-content {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.content-section {
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.content-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.content-section h2 {
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+}
+
+/* Learning Objectives */
+.learning-objectives {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.objective-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+}
+
+.objective-item i {
+    color: #27ae60;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+
+/* Curriculum */
+.curriculum-info {
+    margin-bottom: 1.5rem;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.curriculum-section {
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+}
+
+.curriculum-header {
+    background: #f8f9fa;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s ease;
+}
+
+.curriculum-header:hover {
+    background: #e9ecef;
+}
+
+.curriculum-title {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.curriculum-meta {
+    font-size: 0.875rem;
+    color: #666;
+}
+
+.curriculum-toggle {
+    color: #666;
+    transition: transform 0.3s ease;
+}
+
+.curriculum-section.expanded .curriculum-toggle {
+    transform: rotate(180deg);
+}
+
+.curriculum-content {
+    display: none;
+    padding: 0;
+}
+
+.curriculum-section.expanded .curriculum-content {
+    display: block;
+}
+
+.lesson-item {
+    padding: 0.75rem 1.5rem;
+    border-bottom: 1px solid #f1f3f4;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.lesson-item:last-child {
+    border-bottom: none;
+}
+
+.lesson-icon {
+    color: #3498db;
+    width: 20px;
+}
+
+.lesson-title {
+    flex: 1;
+    color: #2c3e50;
+}
+
+.lesson-duration {
+    color: #666;
+    font-size: 0.875rem;
+}
+
+.lesson-preview {
+    color: #3498db;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.lesson-preview:hover {
+    text-decoration: underline;
+}
+
+/* Requirements List */
+.requirements-list {
+    list-style: none;
+    padding: 0;
+}
+
+.requirements-list li {
+    padding: 0.5rem 0;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.requirements-list li::before {
+    content: '•';
+    color: #3498db;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Reviews Section */
+.reviews-summary {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.rating-breakdown {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.overall-rating {
+    text-align: center;
+}
+
+.rating-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #2c3e50;
+    display: block;
+}
+
+.stars {
+    margin: 0.5rem 0;
+    color: #f39c12;
+}
+
+.rating-text {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.rating-bars {
+    flex: 1;
+}
+
+.rating-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.rating-bar span:first-child {
+    min-width: 60px;
+    font-size: 0.875rem;
+    color: #666;
+}
+
+.bar {
+    flex: 1;
+    height: 8px;
+    background: #e1e5e9;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+    background: #f39c12;
+    border-radius: 4px;
+}
+
+.rating-bar span:last-child {
+    min-width: 40px;
+    font-size: 0.875rem;
+    color: #666;
+    text-align: right;
+}
+
+/* Individual Reviews */
+.review-item {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.review-item:last-child {
+    border-bottom: none;
+}
+
+.review-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.reviewer-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #e1e5e9;
+}
+
+.reviewer-info {
+    flex: 1;
+}
+
+.reviewer-name {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.review-date {
+    color: #666;
+    font-size: 0.875rem;
+}
+
+.review-rating {
+    color: #f39c12;
+}
+
+.review-text {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Feature List */
+.feature-list {
+    list-style: none;
+    padding: 0;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.feature-item:last-child {
+    border-bottom: none;
+}
+
+.feature-item i {
+    color: #3498db;
+    width: 20px;
+}
+
+/* Related Courses */
+.related-course {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f1f3f4;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.related-course:hover {
+    background: #f8f9fa;
+}
+
+.related-course:last-child {
+    border-bottom: none;
+}
+
+.related-course-image {
+    width: 80px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.related-course-info {
+    flex: 1;
+}
+
+.related-course-title {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #2c3e50;
+    margin-bottom: 0.25rem;
+    line-height: 1.3;
+}
+
+.related-course-meta {
+    font-size: 0.75rem;
+    color: #666;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .course-hero-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .course-info {
+        padding-right: 0;
+    }
+    
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+    
+    .rating-breakdown {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    
+    .learning-objectives {
+        grid-template-columns: 1fr;
+    }
+    
+    .review-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
